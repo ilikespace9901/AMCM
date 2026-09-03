@@ -1,9 +1,13 @@
 This file contains all the reactions, theres some chance i forgot one though, temp is in K, *Italic* means its a catalyst and isnt consumed by the reaction, no reaction will be listed twice on 2 different elements
+## LAVA
+- LAVA(COPR) and LAVA(TIN) = BRNZ
+- LAVA(LEAD) and LAVA(TELL) = PBTE
 ## CARB
 - Pressure > 80 and temp > 1500 = PDMN with 0.5%\f
 ## NTRG
 - NTRG and OXYG and temp > 1273.15 = NO2 with 5%\f
 - NTRG and HYGN and *IRON* and pressure > 8 and temp > 723.15 = NH3 with 5%\f
+- NTRG and NEUT = C14
 ## LN2
 - Temp > 77.36 = NTRG
 ## BRON
@@ -25,7 +29,9 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - LF2 and any metal = LF2 and BRMT with 2%/f
 - LF2 and TUNG = WF6 with 5%/f
 ## ALNM
-- ALNM and OXYG = ALMO with 10%/f and OXYG with 50%/f
+- ALNM and <8 neighbours = ALMO with 0.15%/f
+## ALMO
+- ALMO and CARB and temp > 2300 = ALMN and CO2 with 1%/f
 ## CHLR
 - CHLR and any water = TCWR with 10%/f
 - CHLR and SODI = SALT with 20%/f
@@ -99,9 +105,34 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - SFAV and any water = +100K and WATR with 50%
 - SFAV and temp < 611 = SLFA
 ## NFPU
-NFPU and temp > 7474.15 = PLUT
-NFPU = URAN and NEUT at 0.005%/f
-NFPU = +20K with 0.1%/f and temp < random int 1-1000
+- NFPU and temp > 7474.15 = PLUT
+- NFPU = URAN and NEUT at 0.005%/f
+- NFPU = +20K with 0.1%/f and temp < random int 1-1000
 ## YEST
-YEST and 303 < temp < 317 = ETHN with 4%/f
-YEST and 303 < temp < 317 = ETHN with 3.33%/f
+- YEST and 303 < temp < 317 = ETHN with 4%/f
+- YEST and 303 < temp < 317 = ETHN with 3.33%/f
+## C14
+- C14 = NTRG and NEUT with 0.0005%/f
+## HYGN
+- HYGN and temp < 20.27 = LH2
+## LH2
+- LH2 and temp > 20.27 = HYGN
+- LH2 = LH2 and +0.0001K
+## GALL
+- GALL and OXYG = SALT with 0.1%/f
+## LGAL
+- LGAL and OXYG = SALT with 0.1%/f
+- LGAL and ALNM = weakened ALNM
+- LGAL and NTRG and temp > 1500 = NTCT
+## CESI
+- CESI and any water = HYGN and +2 pres and +200K and CESI with 50%/f
+- CESI = CESI + 1 life
+- CESI and FIRE or BFIR or LAVA or PLSM = BFIR and +0.5 pres with 16.6%/f
+## LIQC
+- LIQC and any water = HYGN and +2 pres and +200K and LIQC with 50%/f
+- LIQC and FIRE or BFIR or LAVA or PLSM = BFIR and +0.5 pres with 16.6%/f
+## ARSN
+- ARSN and temp > 817 and pres > 3 = LAVA
+- ARSN and FIRE or BFIR or LAVA or PLSM = BFIR and +0.5 pres with 16.6%/f
+- ARSN and HYGN = ASH3 with 75%/f
+- ARSN and <8 neighbours = AROX with 0.15%/f
