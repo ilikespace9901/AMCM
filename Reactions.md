@@ -77,61 +77,72 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - SO3 + [ANY METAL] = SO3 + BRMT
 - SO3 + [ANY WATER] = (SLFA:90% OR ACID:10%) + [TEMP + 50]
 ## SLFA
-- SLFA + [ANY ORGANICS] = SLFA + CARB + [TEMP +50] | 50%
+- SLFA + [ANY ORGANICS] = SLFA + CARB + [TEMP + 50] | 50%
 - SLFA + [ANY METAL] = SLFA + BRMT
 - SLFA + [ANY WATER] = +100K + WATR | 50%
 ## BRAC
-- BRAC + [TEMP > 373.15] = B2O3 + WTRV + [TEMP +20] | ((temp/400)^8)% | 100% at 711.3K
+- BRAC + [TEMP > 373.15] = B2O3 + WTRV + [TEMP + 20] | ((temp/400)^8)% | 100% at 711.3K
 - BRAC + [ANY METAL] = BRAC + BRMT
 ## HCL
-- HCL + [ANY ORGANICS] = HCL and CARB and +50K with 50%
-- HCL + [ANY METAL] = HCL and BRMT
+- HCL + [ANY ORGANICS] = HCL + CARB + [TEMP + 50] | 50%
+- HCL + [ANY METAL] = HCL + BRMT
 - HCL + [ANY WATER] = DHCL
-- HCL + OXYG and [COPR] = WTRV and CHLR with (temp/690.115)^99)%
+- HCL + OXYG + [COPR] = WTRV + CHLR | (temp/690.115)^99% | 100% at 722.7K
 ## DHCL
-- DHCL and any organics = DHCL and CARB and +50K with 50%/f
-- DHCL and any metal = DHCL and BRMT
+- DHCL + [ANY ORGANICS] = DHCL + CARB + [TEMP + 50] | 50%
+- DHCL + [ANY METAL] = DHCL + BRMT
 ## NAOH
-- NAOH and HCL = SALT and WATR with 5%/f
+- NAOH + HCL = SALT + WATR | 5%
+- NAOH + DHCL = SALT + WATR | 5%
+- NAOH + HNO3 = SDNI + WATR + [TEMP + 500]
 ## H2O2
-- H2O2 and any transition metal = WATR and OXYG and +30K with (15*log((temp-277.5)/2.6))%/f
-- H2O2 and temp > 300.15 = WATR and OXYG and +30K with ((temp/308)^21)%/f
+- H2O2 + [ANY TRANSITION METAL] = WATR + OXYG + [TEMP + 30] | 100%
+- H2O2 + [temp > 300.15] = WATR + OXYG + [TEMP + 30] | ((temp/308)^21)% | 100% at 308K
 ## N2H4
-- N2H4 and IRID = NTRG and HYGN and NH3 with 5%/f
+- N2H4 + IRID = NTRG + HYGN + NH3 with 5%
 ## SFAV
-- SLFA and any organics = SFAV and CARB and +50K with 50%/f
-- SFAV and any metal = SFAV and BRMT
-- SFAV and any water = +100K and WATR with 50%
-- SFAV and temp < 611 = SLFA
+- SFAV + [ANY ORGANICS] = SFAV + CARB + [TEMP + 50] | 50%
+- SFAV + [ANY METAL] = SFAV + BRMT
+- SFAV + [ANY WATER] = [TEMP + 100] + (WATR:50%)
 ## NFPU
-- NFPU and temp > 7474.15 = PLUT
-- NFPU = URAN and NEUT at 0.005%/f
-- NFPU = +20K with 0.1%/f and temp < random int 1-1000
+- NFPU + [TEMP > 7474.15] = PLUT
+- NFPU = URAN + NEUT | 0.005%
+- NFPU = [TEMP + 20] and [TEMP + random(1, 1000)] | 0.1%
 ## YEST
-- YEST and 303 < temp < 317 = ETHN with 4%/f
-- YEST and 303 < temp < 317 = ETHN with 3.33%/f
+- YEST + [TEMP < 317] + [TEMP > 303] = ETHN | 4%
+- YEST + [TEMP < 317] + [TEMP > 303] = GLYC | 3.33%
 ## C14
-- C14 = NTRG and NEUT with 0.0005%/f
+- C14 = NTRG + NEUT | 0.0005%
 ## HYGN
-- HYGN and temp < 20.27 = LH2
+- HYGN + [TEMP < 20.27] = LH2
 ## LH2
-- LH2 and temp > 20.27 = HYGN
-- LH2 = LH2 and +0.0001K
+- LH2 + [TEMP > 20.27] = HYGN
+- LH2 = LH2 + [TEMP + 0.0001]
 ## GALL
-- GALL and OXYG = SALT with 0.1%/f
+- GALL + OXYG = SALT | 0.1%
 ## LGAL
-- LGAL and OXYG = SALT with 0.1%/f
-- LGAL and ALNM = weakened ALNM
-- LGAL and NTRG and temp > 1500 = NTCT
+- LGAL + OXYG = SALT | 0.1%
+- LGAL + NTRG + [TEMP > 1500] = NTCT
 ## CESI
-- CESI and any water = HYGN and +2 pres and +200K and CESI with 50%/f
-- CESI = CESI + 1 life
-- CESI and FIRE or BFIR or LAVA or PLSM = BFIR and +0.5 pres with 16.6%/f
+- CESI + [ANY WATER] = HYGN + [PRESSURE + 2] + [TEMP + 200] + CESI | 50%
+- CESI = CESI + [LIFE + 1]
+- CESI + FIRE = BFIR + [PRESSURE + 0.5] | 16.6%
 ## LIQC
-- LIQC and any water = HYGN and +2 pres and +200K and LIQC with 50%/f
-- LIQC and FIRE or BFIR or LAVA or PLSM = BFIR and +0.5 pres with 16.6%/f
+- LIQC + [ANY WATER] = HYGN + [PRESSURE + 2] + [TEMP + 200] + LIQC | 50%
+- LIQC + FIRE = BFIR + [PRESSURE + 0.5] | 16.6%
 ## ARSN
-- ARSN and temp > 817 and pres > 3 = LAVA
-- ARSN and FIRE or BFIR or LAVA or PLSM = BFIR and +0.5 pres with 16.6%/f
-- ARSN and HYGN = ASH3 with 75%/f
-- ARSN and <8 neighbours = AROX with 0.15%/f
+- ARSN + [TEMP > 817] + [PRESSURE > 3] = LAVA
+- ARSN + FIRE = BFIR + [PRESSURE + 0.5] | 16.6%
+- ARSN + HYGN = ASH3 | 75%
+- ARSN + [NEIGHBOURS < 8] = AROX | 0.15%
+## CALC
+- CALC + OXYG = CAO | 5%
+- CALC + CAO = CAO | 0.5%
+- CALC + [ANY WATER] = CAOH + HYGN + [TEMP + 50] | 5%
+## CAO
+- CAO + HCL = CACL + OXYG | 100%
+- CAO + CO2 = CACB + (CO2:66.6%) | 1%
+- CAO + [ANY WATER] = CAOH + HYGN + [TEMP + 50] | 5%
+## CAOH
+- CAOH + [TEMP > 815] = CAO + WATR
+- CAOH + CO2 = CACB + (CO2:75%) | 1%
