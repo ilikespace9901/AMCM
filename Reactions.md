@@ -1,4 +1,4 @@
-This file contains all the reactions, theres some chance i forgot one though, temp is in K, *Italic* means its a catalyst and isnt consumed by the reaction, no reaction will be listed twice on 2 different elements
+This file contains all the reactions, theres some chance i forgot one though, temp is in kelvins, *Italic* means its a catalyst and isnt consumed by the reaction, no reaction will be listed twice on 2 different elements
 ## LAVA
 - LAVA(COPR) + LAVA(TIN) = BRNZ
 - LAVA(LEAD) + LAVA(TELL) = PBTE
@@ -146,3 +146,20 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## CAOH
 - CAOH + [TEMP > 815] = CAO + WATR
 - CAOH + CO2 = CACB + (CO2:75%) | 1%
+- CAOH + HCL = CACL + OXYG | 100%
+## CACB
+- CACB + [TEMP > 1250] = CO2 + CAO
+- CACB + HCL = WATR + CO2 + CACL
+## CACL
+- CACL + [ANY WATER] = SLTW + (CALC:50% OR CHLR:50%) | 0.2%
+## NO
+- NO + NTRG = N2O | 1%
+- NO + OXYG = NO2 | 1%
+## CH4
+- CH4 + NH3 + [PTNM] = HCYN + HYGN
+- CH4 + WTRV + [TEMP > 1073.15] + [PRESSURE > 5] = ACET + HYGN + [TEMP - 50]
+## C2H4
+- C2H4 + [IRID] + [TEMP > 473.15] + [PRESSURE > 7] = XYLN
+- C2H4 + HCL + [ALUM] + [TEMP > 523.15] = EDC + WATR | 1%
+- C2H4 + HCL + [FECL] = EDC | 2%
+- C2H4 + OXYG + [SLVR] + [TEMP > 473.15] + [TEMP < 573.15] + [PRESSURE > 10] + [PRESSURE < 30] = PTA
