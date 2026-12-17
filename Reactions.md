@@ -9,15 +9,13 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - NTRG + OXYG + [TEMP > 1273.15] = NO2 | 5%
 - NTRG + HYGN + [IRON] + [PRESSURE > 8] + [TEMP > 723.15] = NH3 | 5%
 - NTRG + NEUT = C14
-## LN2
-- TEMP>77.36 = NTRG
 ## BRON
 - BRON+OXYG = B2O3
 ## B2O3
 - B2O3+WATR = BRAC
 ## SULF
-- SULF+HYGN = H2S | 5%/f
-- SULF+IRON = FES | 5%/f
+- SULF+HYGN = H2S | 5%
+- SULF+IRON = FES | 5%
 - SULF+OXYG = SO2 | (temp / 400)^10 / 20% | 100% at 855K
 ## FES
 - FES + [ANY ACID] = H2S | 100%
