@@ -16,7 +16,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## SULF
 - SULF + HYGN = H2S | 5%
 - SULF + IRON = FES | 5%
-- SULF + OXYG = SO2 | (temp / 400)^10 / 20% | 100% at 855K
+- SULF + OXYG = SO2 | (temp / 400)^10 / 20 | 100% at 855K
 ## FES
 - FES + [ANY ACID] = H2S | 100%
 ## H2S
@@ -28,13 +28,13 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - LF2 + [ANY METAL] = LF2 + BRMT | 2%
 - LF2 + TUNG = WF6 | 5%
 ## ALNM
-- ALNM + [NEIGHBOURS < 8] = ALUM with 0.15%
+- ALNM + [NEIGHBOURS < 8] = ALUM | 0.15%
 ## ALUM
 - ALUM + CARB + [TEMP > 2300] = ALMN + CO2 | 1%
 ## CHLR
 - CHLR + [ANY WATER] = TCWR | 10%
 - CHLR + SODI = SALT with | 20%
-- CHLR + HYGN = HCL | (temp/580)^21% | 100% at 580K
+- CHLR + HYGN = HCL | (temp/580)^21 | 100% at 580K
 - CHLR + IRON = FECL
 ## SODI
 - SODI + [ANY WATER] = NAOH + [TEMP + 50] + (HYGN:90%, FIRE:10%) | 50%
@@ -53,7 +53,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - COPR + SULF = CUS | 5%
 ## CUS
 - CUS + [ANY ACID] = H2S + COPR | 5%
-- CUS + [TEMP > 493] = COPR + SULF + [PRESSURE + 1] and [TEMP + 20] | temp/1000)^5 * 50% | 100% at 1148.7K
+- CUS + [TEMP > 493] = COPR + SULF + [PRESSURE + 1] and [TEMP + 20] | temp/1000)^5 * 50 | 100% at 1148.7K
 ## PDMN
 - PDMN + [TEMP > 5031] = BDMM
 ## NO2
@@ -64,14 +64,14 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - HNO3 + [ANY METAL] = BRMT | 5%
 - HNO3 + NH3 = AMNI | 33%
 ## AMNI
-- AMNI + [TEMP > 453] = FIRE + WTRV + [PRESSURE + 1] + [TEMP + 50] | ((temp - 400) / 500)^3 * 50% | 100% at 1029.96K
+- AMNI + [TEMP > 453] = FIRE + WTRV + [PRESSURE + 1] + [TEMP + 50] | ((temp - 400) / 500)^3 * 50 | 100% at 1029.96K
 ## SLVR
 - SLVR + SULF + [TEMP > 423] = AG2S
 - SLVR + H2S = AG2S + HYGN | 10%
 ## AG2S
 - AG2S + [ANY ACID] = SLVR + H2S | 5%
 ## SO2
-- SO2 + OXYG + [VANM] = SO3 | ((temp - 673) / 50)^3 * 20% | 100% at 758.5K
+- SO2 + OXYG + [VANM] = SO3 | ((temp - 673) / 50)^3 * 20 | 100% at 758.5K
 ## SO3
 - SO3 + [ANY ORGANICS] = SO3 + FIRE | 50%
 - SO3 + [ANY METAL] = SO3 + BRMT
@@ -81,13 +81,13 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - SLFA + [ANY METAL] = SLFA + BRMT
 - SLFA + [ANY WATER] = +100K + WATR | 50%
 ## BRAC
-- BRAC + [TEMP > 373.15] = B2O3 + WTRV + [TEMP + 20] | ((temp/400)^8)% | 100% at 711.3K
+- BRAC + [TEMP > 373.15] = B2O3 + WTRV + [TEMP + 20] | ((temp/400)^8) | 100% at 711.3K
 - BRAC + [ANY METAL] = BRAC + BRMT
 ## HCL
 - HCL + [ANY ORGANICS] = HCL + CARB + [TEMP + 50] | 50%
 - HCL + [ANY METAL] = HCL + BRMT
 - HCL + [ANY WATER] = DHCL
-- HCL + OXYG + [COPR] = WTRV + CHLR | (temp/690.115)^99% | 100% at 722.7K
+- HCL + OXYG + [COPR] = WTRV + CHLR | (temp/690.115)^99 | 100% at 722.7K
 ## DHCL
 - DHCL + [ANY ORGANICS] = DHCL + CARB + [TEMP + 50] | 50%
 - DHCL + [ANY METAL] = DHCL + BRMT
@@ -97,7 +97,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - NAOH + HNO3 = SDNI + WATR + [TEMP + 500]
 ## H2O2
 - H2O2 + [ANY TRANSITION METAL] = WATR + OXYG + [TEMP + 30] | 100%
-- H2O2 + [temp > 300.15] = WATR + OXYG + [TEMP + 30] | ((temp/308)^21)% | 100% at 308K
+- H2O2 + [temp > 300.15] = WATR + OXYG + [TEMP + 30] | ((temp/308)^21) | 100% at 308K
 ## N2H4
 - N2H4 + IRID = NTRG + HYGN + NH3 with 5%
 ## SFAV
