@@ -1,4 +1,5 @@
-This file contains all the reactions, theres some chance i forgot one though, temp is in kelvins, *Italic* means its a catalyst and isnt consumed by the reaction, no reaction will be listed twice on 2 different elements
+This file contains all the reactions, theres some chance i forgot one though, temp is in kelvins, *Italic* means its a catalyst and isnt consumed by the reaction
+
 ## LAVA
 - LAVA(COPR) + LAVA(TIN) = BRNZ
 - LAVA(LEAD) + LAVA(TELL) = PBTE
@@ -36,8 +37,9 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - CHLR + [ANY WATER] = TCWR | 10%
 - CHLR + SODI = SALT with | 20%
 - CHLR + HYGN = HCL | (temp/580)^21% | 100% at 580K
+- CHLR + IRON = FECL
 ## SODI
-- SODI + [ANY WATER] = NAOH + [TEMP + 50] + (HYGN:90% OR FIRE:10%) | 50%
+- SODI + [ANY WATER] = NAOH + [TEMP + 50] + (HYGN:90%, FIRE:10%) | 50%
 ## TCWR
 - TCWR + PLNT = TCWR | 50%
 ## BRMN
@@ -75,7 +77,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## SO3
 - SO3 + [ANY ORGANICS] = SO3 + FIRE | 50%
 - SO3 + [ANY METAL] = SO3 + BRMT
-- SO3 + [ANY WATER] = (SLFA:90% OR ACID:10%) + [TEMP + 50]
+- SO3 + [ANY WATER] = (SLFA:90%, ACID:10%) + [TEMP + 50]
 ## SLFA
 - SLFA + [ANY ORGANICS] = SLFA + CARB + [TEMP + 50] | 50%
 - SLFA + [ANY METAL] = SLFA + BRMT
@@ -151,7 +153,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - CACB + [TEMP > 1250] = CO2 + CAO
 - CACB + HCL = WATR + CO2 + CACL
 ## CACL
-- CACL + [ANY WATER] = SLTW + (CALC:50% OR CHLR:50%) | 0.2%
+- CACL + [ANY WATER] = SLTW + (CALC:50%, CHLR:50%) | 0.2%
 ## NO
 - NO + NTRG = N2O | 1%
 - NO + OXYG = NO2 | 1%
@@ -161,5 +163,23 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## C2H4
 - C2H4 + [IRID] + [TEMP > 473.15] + [PRESSURE > 7] = XYLN
 - C2H4 + HCL + [ALUM] + [TEMP > 523.15] = EDC + WATR | 1%
+- C2H4 + HCL + OXYG + [ALUM] + [TEMP > 523.15] = EDC + WATR | 10%
 - C2H4 + HCL + [FECL] = EDC | 2%
 - C2H4 + OXYG + [SLVR] + [TEMP > 473.15] + [TEMP < 573.15] + [PRESSURE > 10] + [PRESSURE < 30] = PTA
+## ACET
+- ACET + [ANY METAL] = ACET + BRMT | 5%
+- ACET + C2H4 = VACT + WATR | 1%
+- ACET + C2H4 + OXYG = VACT + WATR | 10%
+## EDC
+- EDC + [TEMP > 773.15] + [PRESSURE > 15] = VCM + HCL
+## FECL
+- FECL + [TEMP > 589] = GAS | 0.1%
+- FECL + WATR = DSTW + (FECL:99%, RESD:1%)
+# XYLN
+- XYLN + ACET + [CBLT] + [TEMP > 448.15] + [TEMP < 498.15] + [PRESSURE > 15] + [PRESSURE < 30] = PTA + WATR | 1%
+- XYLN + ACET + OXYG + [CBLT] + [TEMP > 448.15] + [TEMP < 498.15] + [PRESSURE > 15] + [PRESSURE < 30] = PTA + WATR | 10%
+## ETGL
+- ETGL + WATR = SLTW + (ETGL:50%)
+- ETGL + PTA + [TEMP > 513.15] + [TEMP < 533.15] + [PRESSURE > 3] + [PRESSURE < 5] = BHET
+## BHET
+- BHET + TTAN +;[TEMP > 543] + [TEMP < 563] + [PRESSURE < 0] = BHET + TTAN
