@@ -1,59 +1,59 @@
 This file contains all the reactions, theres some chance i forgot one though, temp is in K, *Italic* means its a catalyst and isnt consumed by the reaction, no reaction will be listed twice on 2 different elements
 ## LAVA
-- LAVA(COPR) and LAVA(TIN) = BRNZ
-- LAVA(LEAD) and LAVA(TELL) = PBTE
+- LAVA(COPR) + LAVA(TIN) = BRNZ
+- LAVA(LEAD) + LAVA(TELL) = PBTE
 ## CARB
-- Pressure > 80 and temp > 1500 = PDMN with 0.5%\f
+- [PRESSURE > 80] + [TEMP > 1500] = PDMN | 0.5%
 ## NTRG
-- NTRG and OXYG and temp > 1273.15 = NO2 with 5%\f
-- NTRG and HYGN and *IRON* and pressure > 8 and temp > 723.15 = NH3 with 5%\f
-- NTRG and NEUT = C14
+- NTRG + OXYG + [TEMP > 1273.15] = NO2 | 5%
+- NTRG + HYGN + [IRON] + [PRESSURE > 8] + [TEMP > 723.15] = NH3 | 5%
+- NTRG + NEUT = C14
 ## LN2
-- Temp > 77.36 = NTRG
+- TEMP>77.36 = NTRG
 ## BRON
-- BRON and OXYG = B2O3
+- BRON+OXYG = B2O3
 ## B2O3
-- B2O3 and WATR = BRAC
+- B2O3+WATR = BRAC
 ## SULF
-- SULF and HYGN = H2S with 5%/f
-- SULF and IRON = FES with 5%/f
-- SULF and OXYG = SO2 with (temp / 400)^10 / 20)%/f
+- SULF+HYGN = H2S | 5%/f
+- SULF+IRON = FES | 5%/f
+- SULF+OXYG = SO2 | (temp / 400)^10 / 20)% | 100% at 855K
 ## FES
-- FES and ACID = H2S with 100%/f
+- FES + [ANY ACID] = H2S | 100%
 ## H2S
-- H2S and OXYG = SULF and H2O2 with 5%/f
+- H2S + OXYG = SULF + H2O2 | 5%
 ## FLOR
-- FLOR and any metal = FLOR and BRMT with 2%/f
-- FLOR and TUNG = WF6 with 5%/f
+- FLOR + [ANY METAL] = FLOR + BRMT | 2%
+- FLOR + TUNG = WF6 | 5%
 ## LF2
-- LF2 and any metal = LF2 and BRMT with 2%/f
-- LF2 and TUNG = WF6 with 5%/f
+- LF2 + [ANY METAL] = LF2 + BRMT | 2%
+- LF2 + TUNG = WF6 | 5%
 ## ALNM
-- ALNM and <8 neighbours = ALMO with 0.15%/f
-## ALMO
-- ALMO and CARB and temp > 2300 = ALMN and CO2 with 1%/f
+- ALNM + [NEIGHBOURS < 8] = ALUM with 0.15%
+## ALUM
+- ALUM + CARB + [TEMP > 2300] = ALMN + CO2 | 1%
 ## CHLR
-- CHLR and any water = TCWR with 10%/f
-- CHLR and SODI = SALT with 20%/f
-- CHLR and HYGN = HCL with (temp/580)^21)%/f
+- CHLR + [ANY WATER] = TCWR | 10%
+- CHLR + SODI = SALT with | 20%
+- CHLR + HYGN = HCL | (temp/580)^21)% | 100% at 580K
 ## SODI
-- SODI and any water = NAOH with 50%/f and HYGN with 90% or FIRE with 10% and +30K
+- SODI + [ANY WATER] = NAOH + [TEMP + 50] + (HYGN:90% OR FIRE:10%) | 50%
 ## TCWR
-- TCWR and PLNT = TCWR with 50%/f
+- TCWR + PLNT = TCWR | 50%
 ## BRMN
-- BRMN and SODI = NABR with 5%/f
-- BRMN and any water = TCWR with 10%/f
+- BRMN + SODI = NABR | 5%
+- BRMN + [ANY WATER] = TCWR | 10%
 ## BRMV
-- BRMV and any water = TCWR with 10%/f
+- BRMV + [ANY WATER] = TCWR | 10%
 ## NABR
-- NABR and CHLR = SALT and BRMN with 5%/f
+- NABR + CHLR = SALT + BRMN | 5%
 ## ZINC
-- ZINC and an acid = HYGN with 4%/f or an acid with 50%
+- ZINC + [ANY ACID] = HYGN | 4%
 ## COPR
-- COPR and SULF = CUS with 5%/f
+- COPR + SULF = CUS | 5%
 ## CUS
-- CUS and an acid = H2S and COPR with 5%/f
-- CUS and temp > 493 = COPR and SULF and +1 pressure and +20K with (temp/1000)^5 * 50)%/f
+- CUS + [ANY ACID] = H2S + COPR | 5%
+- CUS + [TEMP > 493] = COPR + SULF + [PRESSURE + 1] and [TEMP + 20] | (temp/1000)^5 * 50)%
 ## PDMN
 - PDMN and temp > 5031 = BDMM
 ## NO2
