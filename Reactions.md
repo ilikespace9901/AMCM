@@ -17,7 +17,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## SULF
 - SULF+HYGN = H2S | 5%/f
 - SULF+IRON = FES | 5%/f
-- SULF+OXYG = SO2 | (temp / 400)^10 / 20)% | 100% at 855K
+- SULF+OXYG = SO2 | (temp / 400)^10 / 20% | 100% at 855K
 ## FES
 - FES + [ANY ACID] = H2S | 100%
 ## H2S
@@ -35,7 +35,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## CHLR
 - CHLR + [ANY WATER] = TCWR | 10%
 - CHLR + SODI = SALT with | 20%
-- CHLR + HYGN = HCL | (temp/580)^21)% | 100% at 580K
+- CHLR + HYGN = HCL | (temp/580)^21% | 100% at 580K
 ## SODI
 - SODI + [ANY WATER] = NAOH + [TEMP + 50] + (HYGN:90% OR FIRE:10%) | 50%
 ## TCWR
@@ -53,42 +53,41 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - COPR + SULF = CUS | 5%
 ## CUS
 - CUS + [ANY ACID] = H2S + COPR | 5%
-- CUS + [TEMP > 493] = COPR + SULF + [PRESSURE + 1] and [TEMP + 20] | (temp/1000)^5 * 50)%
+- CUS + [TEMP > 493] = COPR + SULF + [PRESSURE + 1] and [TEMP + 20] | temp/1000)^5 * 50% | 100% at 1148.7K
 ## PDMN
-- PDMN and temp > 5031 = BDMM
+- PDMN + [TEMP > 5031] = BDMM
 ## NO2
-- NO2 and WATR = HNO3 with 5%/f
+- NO2 + [ANY WATER] = HNO3 | 5%
 ## NH3
-- NH3 and NO2 = NTRG and WATR with 5%/f
+- NH3 + NO2 = NTRG + WATR | 5%
 ## HNO3
-- HNO3 and any metal = BRMT with 5%/f
-- HNO3 and NH3 = AMNI with 33%/f
+- HNO3 + [ANY METAL] = BRMT | 5%
+- HNO3 + NH3 = AMNI | 33%
 ## AMNI
-- AMNI and temp > 443 = FIRE and WTRV and +1 pressure and +50K with ((temp - 400) / 500)^3 * 50)%/f
+- AMNI + [TEMP > 453] = FIRE + WTRV + [PRESSURE + 1] + [TEMP + 50] | ((temp - 400) / 500)^3 * 50% | 100% at 1029.96K
 ## SLVR
-- SLVR and SULF = AG2S with ((temp / 1000)^4 * 10)%/f
-- SLVR and H2S = AG2S with ((temp / 1000)^3 * 15)%/f
+- SLVR + SULF + [TEMP > 423] = AG2S
+- SLVR + H2S = AG2S + HYGN | 10%
 ## AG2S
-- AG2S and an acid = SLVR and H2S with 5%/f
+- AG2S + [ANY ACID] = SLVR + H2S | 5%
 ## SO2
-- SO2 and OXYG and *VANM* = SO3 with (temp - 673) / 50)^3 * 20)%/f
+- SO2 + OXYG + [VANM] = SO3 | ((temp - 673) / 50)^3 * 20% | 100% at 758.5K
 ## SO3
-- SO3 and any organics = SO3 and FIRE with 50%/f
-- SO3 and any metal = SO3 and BRMT
-- SO3 and any water = SLFA with 90% and ACID with 10% and +50K
+- SO3 + [ANY ORGANICS] = SO3 + FIRE | 50%
+- SO3 + [ANY METAL] = SO3 + BRMT
+- SO3 + [ANY WATER] = (SLFA:90% OR ACID:10%) + [TEMP + 50]
 ## SLFA
-- SLFA and any organics = SLFA and CARB and +50K with 50%/f
-- SLFA and any metal = SLFA and BRMT
-- SLFA and any water = +100K and WATR with 50%
-- SLFA and temp > 611 = SFAV
+- SLFA + [ANY ORGANICS] = SLFA + CARB + [TEMP +50] | 50%
+- SLFA + [ANY METAL] = SLFA + BRMT
+- SLFA + [ANY WATER] = +100K + WATR | 50%
 ## BRAC
-- BRAC and temp > 373.15 = B2O3 and WTRV and +20K with ((temp/400)^8)%/f
-- BRAC and any metal = BRAC and BRMT
+- BRAC + [TEMP > 373.15] = B2O3 + WTRV + [TEMP +20] | ((temp/400)^8)% | 100% at 711.3K
+- BRAC + [ANY METAL] = BRAC + BRMT
 ## HCL
-- HCL and any organics = HCL and CARB and +50K with 50%/f
-- HCL and any metal = HCL and BRMT
-- HCL and any water = DHCL
-- HCL and OXYG and *COPR* = WTRV and CHLR with (temp/690.115)^99)%/f
+- HCL + [ANY ORGANICS] = HCL and CARB and +50K with 50%
+- HCL + [ANY METAL] = HCL and BRMT
+- HCL + [ANY WATER] = DHCL
+- HCL + OXYG and [COPR] = WTRV and CHLR with (temp/690.115)^99)%
 ## DHCL
 - DHCL and any organics = DHCL and CARB and +50K with 50%/f
 - DHCL and any metal = DHCL and BRMT
