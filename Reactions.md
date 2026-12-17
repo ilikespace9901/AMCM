@@ -107,7 +107,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## NFPU
 - NFPU + [TEMP > 7474.15] = PLUT
 - NFPU = URAN + NEUT | 0.005%
-- NFPU = [TEMP + 20] and [TEMP + random(1, 1000)] | 0.1%
+- NFPU = [TEMP + 20] | 0.1% + [TEMP < random(1, 1000)]
 ## YEST
 - YEST + [TEMP < 317] + [TEMP > 303] = ETHN | 4%
 - YEST + [TEMP < 317] + [TEMP > 303] = GLYC | 3.33%
