@@ -12,7 +12,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 ## BRON
 - BRON + OXYG = B2O3
 ## B2O3
-- B2O3 + WATR = BRAC
+- B2O3 + WATR = BRAC | 10%
 ## SULF
 - SULF + HYGN = H2S | 5%
 - SULF + IRON = FES | 5%
