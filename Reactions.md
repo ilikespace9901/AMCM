@@ -33,7 +33,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - ALUM + CARB + [TEMP > 2300] = ALMN + CO2 | 1%
 ## CHLR
 - CHLR + [ANY WATER] = TCWR | 10%
-- CHLR + SODI = SALT with | 20%
+- CHLR + SODI = SALT | 20%
 - CHLR + HYGN = HCL | (temp/580)^21 | 100% at 580K
 - CHLR + IRON = FECL
 ## SODI
@@ -180,4 +180,4 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - ETGL + WATR = SLTW + (ETGL:50%)
 - ETGL + PTA + [TEMP > 513.15] + [TEMP < 533.15] + [PRESSURE > 3] + [PRESSURE < 5] = BHET
 ## BHET
-- BHET + TTAN +;[TEMP > 543] + [TEMP < 563] + [PRESSURE < 0] = BHET + TTAN
+- BHET + [TTAN] + [TEMP > 543] + [TEMP < 563] + [PRESSURE < 0] = BHET
