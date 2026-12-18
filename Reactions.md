@@ -99,7 +99,7 @@ This file contains all the reactions, theres some chance i forgot one though, te
 - H2O2 + [ANY TRANSITION METAL] = WATR + OXYG + [TEMP + 30] | 100%
 - H2O2 + [temp > 300.15] = WATR + OXYG + [TEMP + 30] | ((temp/308)^21) | 100% at 308K
 ## N2H4
-- N2H4 + IRID = NTRG + HYGN + NH3 with 5%
+- N2H4 + IRID = NTRG + HYGN + NH3 | 5%
 ## SFAV
 - SFAV + [ANY ORGANICS] = SFAV + CARB + [TEMP + 50] | 50%
 - SFAV + [ANY METAL] = SFAV + BRMT
