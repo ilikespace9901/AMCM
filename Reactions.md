@@ -1,10 +1,10 @@
-This file contains all the reactions, theres some chance i forgot one though, temp is in kelvins, *Italic* means its a catalyst and isnt consumed by the reaction
+This file contains all the reactions, theres some chance i forgot one though, temp is in kelvins, [ELEM] means its a catalyst and isnt consumed by the reaction
 
 ## LAVA
 - LAVA(COPR) + LAVA(TIN) = BRNZ
 - LAVA(LEAD) + LAVA(TELL) = PBTE
 ## CARB
-- [PRESSURE > 80] + [TEMP > 1500] = PDMN | 0.5%
+- CARB + [PRESSURE > 80] + [TEMP > 1500] = PDMN | 0.5%
 ## NTRG
 - NTRG + OXYG + [TEMP > 1273.15] = NO2 | 5%
 - NTRG + HYGN + [IRON] + [PRESSURE > 8] + [TEMP > 723.15] = NH3 | 5%
